@@ -1,0 +1,6 @@
+{
+  "name": "security-audit-framework",
+  "version": "1.0.0",
+  "description": "Framework d'audit de sécurité basé sur un agent",
+  "private": true
+}
