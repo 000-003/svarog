@@ -1,0 +1,9 @@
+{
+    "allowed_dirs": ["/home/user1808", "/tmp"],
+    "max_file_size_mb": 10,
+    "max_exec_timeout_ms": 30000,
+    "max_files_per_op": 100,
+    "snapshot_enabled": true,
+    "snapshot_retention_days": 7,
+    "log_level": "info"
+}

@@ -1,0 +1,40 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: svarog_agent
+      POSTGRES_USER: svarog
+      POSTGRES_PASSWORD: ${SVAROG_DB_PASSWORD:-svarog_secret}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U svarog -d svarog_agent"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  agent:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SVAROG_DB_HOST: postgres
+      SVAROG_DB_NAME: svarog_agent
+      SVAROG_DB_USER: svarog
+      SVAROG_DB_PASSWORD: ${SVAROG_DB_PASSWORD:-svarog_secret}
+      SVAROG_CONFIG: /svarog/config/paths.json
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./models:/svarog/models
+      - ./workspace:/workspace
+      - ./config:/svarog/config
+    stdin_open: true
+    tty: true
+
+volumes:
+  pgdata:
