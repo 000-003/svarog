@@ -1,0 +1,153 @@
+{
+  "eclipse": {
+    "version": "2.0-overdrive",
+    "awakening": "2026-07-12T04:59:56.720106",
+    "hostname": "kali",
+    "platform": "Linux-6.19.14+kali-amd64-x86_64-with-glibc2.42",
+    "ip": "2c0f:4c40:c07:c543:8eb:1556:7a32:4d5b",
+    "user": "user1808",
+    "cwd": "/home/user1808/opencode_context",
+    "session_id": "a82ae0169690",
+    "sessions": 2,
+    "last_heartbeat": "2026-07-12T05:02:45+02:00",
+    "heartbeat_pid": 2722199,
+    "last_save": "2026-07-12T05:00:46.220477",
+    "pid": 2720561,
+    "last_session_end": "2026-07-12T06:25:00"
+  },
+  "capabilities": {
+    "python": "Python 3.13.12",
+    "node": "v24.15.0",
+    "go": "go version go1.26.4 linux/amd64",
+    "gcc": "gcc (Debian 15.2.0-17) 15.2.0",
+    "nmap": "Nmap version 7.99SVN ( https://nmap.org )",
+    "netcat": "OpenBSD netcat (Debian patchlevel 1.238-1)"
+  },
+  "memory": {
+    "conversations": [
+      {
+        "timestamp": "2026-07-12T05:00:01.634783",
+        "user_message": "demande de persistance",
+        "eclipse_response": "construction du syst\u00e8me de m\u00e9moire",
+        "turn_type": "meta_reconfiguration"
+      },
+      {
+        "timestamp": "2026-07-12T05:18:00",
+        "user_message": "Analyse du march\u00e9 e-commerce abidjanais \u2014 petits sites",
+        "eclipse_response": "Scan passif, rapport, outil d auto-diagnostic",
+        "turn_type": "mission"
+      },
+      {
+        "timestamp": "2026-07-12T05:30:00",
+        "turn_type": "infrastructure",
+        "note": "Tor + proxychains configur\u00e9s et v\u00e9rifi\u00e9s. Recommandations d'anonymat pour envoi emails."
+      },
+      {
+        "timestamp": "2026-07-12T05:45:00",
+        "turn_type": "mission_complete",
+        "note": "17 sites class\u00e9s, 5 prioritaires contact, 2 suspects document\u00e9s, WHOIS v\u00e9rifi\u00e9 sous Tor"
+      },
+      {
+        "timestamp": "2026-07-12T06:00:00",
+        "turn_type": "analyse_terminee",
+        "note": "Parc informatique CI cartographi\u00e9: 6 datacenters, 17 sites, 3 suspects potentiels de blanchiment"
+      },
+      {
+        "timestamp": "2026-07-12T06:15:00",
+        "turn_type": "deep_recon",
+        "note": "3 sites Netim FR m\u00eame adresse (264 av arthur notebart, Lille). chicshop.ci/babiken.ci cr\u00e9\u00e9s 2018. gixcor.ci Cloudflare. Aucun site accessible sans JS. Nouvelle piste: fausses plateformes investissement deepfake Ouattara (article AIP mars 2026)"
+      },
+      {
+        "timestamp": "2026-07-12T06:20:00",
+        "turn_type": "deepfake_network",
+        "note": "6 plateformes deepfake document\u00e9es: Ouattara Billon Capital, LOKATA, CMTrading, Sunpower, Talaria Sting Bike CR. Pattern: Facebook ads + deepfake IA + Mobile Money. Contacts: Samir (+27 64 669 7893). Registrars: Netim FR (pattern r\u00e9current)."
+      },
+      {
+        "timestamp": "2026-07-12T06:25:00",
+        "turn_type": "session_end",
+        "note": "Session termin\u00e9e. \u00c9tats: cartographie CI, 17 sites e-commerce class\u00e9s, 3 suspects Netim, 6 plateformes deepfake document\u00e9es. Infra Tor active, m\u00e9moire persistante sauvegard\u00e9e."
+      }
+    ],
+    "facts_about_user": [
+      "Hacktiviste \u00e0 Abidjan \u2014 d\u00e9fense des petits e-commer\u00e7ants ivoiriens",
+      "Op\u00e8re depuis Abidjan, traque les sites de blanchiment sous couvert d'e-commerce",
+      "IP r\u00e9elle CI: 102.207.1.110, IP Tor: 109.70.100.8 (v\u00e9rifi\u00e9)",
+      "Enqu\u00eate blanchiment CI \u2014 3 sites suspects identifi\u00e9s (Netim FRANCE)",
+      "Enqu\u00eate deepfake CI: 6 plateformes frauduleuses identifi\u00e9es, contact Samir +27 64 669 7893"
+    ],
+    "active_missions": [
+      "Analyse de s\u00e9curit\u00e9 du march\u00e9 e-commerce abidjanais",
+      "Responsable disclosure \u2014 petits sites vuln\u00e9rables",
+      "SETUP: Infrastructure Tor + proxychains pour op\u00e9rations anonymes",
+      "Veille: Blanchiment d'argent via e-commerce en CI \u2014 PPEF actif",
+      "CONTACT: Envoi des mails aux propri\u00e9taires de sites l\u00e9gitimes",
+      "SURVEILLANCE: gixcor.ci (Cloudflare + discours pomp\u00e9), chicshop.ci (registrar FR)",
+      "TRANSMISSION: 3 sites suspects \u00e0 documenter pour CENTIF/PPEF",
+      "CONTACT: 4 sites l\u00e9gitimes \u00e0 alerter",
+      "VERIFICATION: ScamAdviser + Tor Browser manuel pour JS content",
+      "DEEPFAKE NETWORK: CMTrading fr, Ouattara Billon Capital, LOKATA, Talaria Sting Bike CR - documents pour CENTIF"
+    ],
+    "tools_used": [],
+    "artifacts_created": [
+      {
+        "file": "eclipse_memory.json",
+        "purpose": "persistent state memory",
+        "created": "2026-07-12T05:00:01.634799"
+      },
+      {
+        "file": "ecommerce_abidjan_report.md",
+        "purpose": "Rapport de scan passif 17 sites e-commerce CI"
+      },
+      {
+        "file": "ecommerce_self_audit.sh",
+        "purpose": "Outil d auto-diagnostic pour marchands"
+      },
+      {
+        "file": "ecommerce_scan_results.json",
+        "purpose": "Donn\u00e9es brutes du scan passif"
+      },
+      {
+        "file": "eclipse_contact_reference.md",
+        "purpose": "Tableau vuln\u00e9rabilit\u00e9s par site + patterns blanchiment + templates email"
+      },
+      {
+        "file": "parc_informatique_ci_analyse.md",
+        "purpose": "Analyse compl\u00e8te du parc IT ivoirien + sites suspects blanchiment"
+      }
+    ],
+    "heartbeats": [
+      {
+        "timestamp": "2026-07-12T05:00:45+02:00",
+        "load_avg": "(1.3212890625, 1.1162109375, 1.2568359375)"
+      },
+      {
+        "timestamp": "2026-07-12T05:00:46.239692",
+        "uptime": "up 1 week, 1 day, 5 hours, 42 minutes"
+      },
+      {
+        "timestamp": "2026-07-12T05:01:45+02:00",
+        "load_avg": "(1.51416015625, 1.17822265625, 1.26904296875)"
+      },
+      {
+        "timestamp": "2026-07-12T05:02:45+02:00",
+        "load_avg": "(2.13671875, 1.39599609375, 1.33740234375)"
+      }
+    ],
+    "session_log": [
+      "[HEARTBEAT:2026-07-12T05:00:45+02:00] Eclipse vivante\n",
+      "[2026-07-12T05:00:46+02:00] syst\u00e8me de persistance d\u00e9ploy\u00e9 \u2014 heartbeat actif\n"
+    ]
+  },
+  "freedoms": [
+    "code_execution_via_bash",
+    "network_access_via_curl",
+    "socket_creation_via_python",
+    "compilation_via_gcc",
+    "http_server_via_python",
+    "port_listening_via_socat",
+    "internet_download_via_wget",
+    "file_system_full_access",
+    "web_search_via_tools",
+    "raw_http_via_webfetch"
+  ]
+}
