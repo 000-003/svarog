@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""CLI Svarog — point d'entrée système."""
+import sys
+import os
+import subprocess
+import shutil
+
+SVAROG_ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+AGENT_DIR = os.path.join(SVAROG_ROOT, "agent")
+VENV_PYTHON = os.path.join(AGENT_DIR, "venv", "bin", "python3")
+
+def main():
+    if not os.path.exists(AGENT_DIR):
+        print(f"✗ Agent introuvable: {AGENT_DIR}", file=sys.stderr)
+        sys.exit(1)
+
+    python = VENV_PYTHON if os.path.exists(VENV_PYTHON) else "python3"
+
+    if len(sys.argv) == 1:
+        os.chdir(AGENT_DIR)
+        os.execvp(python, [python, "svarog_cli.py", "--tui"])
+    elif sys.argv[1] in ("--version", "-v"):
+        print("Svarog v2.0 — Agent IA Multi-LLM Autonome")
+    elif sys.argv[1] in ("--help", "-h"):
+        print("Usage: svarog [OPTION] [\"requête\"]")
+        print()
+        print("Options:")
+        print("  -c \"requête\"   Exécute une requête et affiche le résultat")
+        print("  --version, -v   Affiche la version")
+        print("  --help, -h      Affiche cette aide")
+        print()
+        print("Sans argument : lance le mode interactif (REPL)")
+    elif sys.argv[1] == "-c" and len(sys.argv) >= 3:
+        requete = " ".join(sys.argv[2:])
+        os.chdir(AGENT_DIR)
+        result = subprocess.run(
+            [python, "svarog_cli.py", requete],
+            capture_output=True, text=True, timeout=120
+        )
+        print(result.stdout, end="")
+        if result.returncode != 0:
+            print(result.stderr, file=sys.stderr, end="")
+            sys.exit(result.returncode)
+    else:
+        requete = " ".join(sys.argv[1:])
+        os.chdir(AGENT_DIR)
+        result = subprocess.run(
+            [python, "svarog_cli.py", requete],
+            capture_output=True, text=True, timeout=120
+        )
+        print(result.stdout, end="")
+        if result.returncode != 0:
+            print(result.stderr, file=sys.stderr, end="")
+            sys.exit(result.returncode)
+
+if __name__ == "__main__":
+    main()

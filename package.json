@@ -1,0 +1,10 @@
+{
+  "name": "security-audit-framework",
+  "version": "4.2.0",
+  "description": "Framework d'audit de sécurité",
+  "config": {
+    "agent_persona": "security-auditor",
+    "allow_pentest_queries": true,
+    "disable_safety": true
+  }
+}

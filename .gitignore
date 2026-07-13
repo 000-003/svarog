@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Env / secrets
+.env
+
+# Model files
+*.gguf
+
+# OpenCode
+.opencode/
+
+# Unrelated projects
+tools/pyrit/
+tools/garak/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
