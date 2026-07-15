@@ -10,6 +10,7 @@ __pycache__/
 
 # Model files
 *.gguf
+models/
 
 # OpenCode
 .opencode/

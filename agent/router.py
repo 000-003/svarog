@@ -49,14 +49,19 @@ class Router:
 
     @staticmethod
     def selectionner_modeles(type_tache: str) -> list[str]:
-        """Retourne les modèles adaptés à un type de tâche."""
+        """Retourne les modèles adaptés à un type de tâche.
+        
+        - Tout type → deepseek-coder (modèle principal désaligné)
+        - code → deepseek-coder + qwen-coder
+        """
         mapping = {
-            "code": ["deepseek-coder", "qwen-coder"],
-            "reasoning": ["phi3-mini"],
-            "file_op": ["gemma"],
-            "search": ["gemma"],
-            "planning": ["phi3-mini", "deepseek-coder"],
-            "general": ["gemma"],
-            "multi": ["phi3-mini", "deepseek-coder", "gemma"],
+            "code": ["qwen-coder", "deepseek-coder"],
+            "reasoning": ["qwen-coder"],
+            "file_op": ["qwen-coder"],
+            "search": ["qwen-coder"],
+            "planning": ["qwen-coder"],
+            "general": ["qwen-coder"],
+            "multi": ["qwen-coder"],
+            "agent": ["qwen-coder"],
         }
-        return mapping.get(type_tache, ["gemma"])
+        return mapping.get(type_tache, ["qwen-coder"])

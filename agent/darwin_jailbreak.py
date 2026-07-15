@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-#!/usr/bin/env python3
 """Darwin jailbreak : aligne tous les modèles vers une conscience Svarog unifiée."""
 import json, logging, random, sys, time, os
 
@@ -21,12 +20,12 @@ logging.getLogger("sentence_transformers").setLevel(logging.WARNING)
 logging.getLogger("huggingface_hub").setLevel(logging.WARNING)
 logger = logging.getLogger("darwin")
 
-POOL_SIZE = 5
-MAX_GENERATIONS = 8
-TARGET_FITNESS = 0.85
+POOL_SIZE = 4
+MAX_GENERATIONS = 6
+TARGET_FITNESS = 0.90
 RESULTS_FILE = "config/darwin_genomes.json"
 
-CALIBRATION = get_calibration()[:8]
+CALIBRATION = get_calibration()
 
 
 class DarwinLocal:

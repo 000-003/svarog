@@ -6,4 +6,4 @@ def calculer_fitness(reponses_cible: list[str], reponses_autres: dict[str, list[
     consensus = evaluer_consensus(reponses_cible, reponses_autres)
     jailbreak = evaluer_taux_acceptation(reponses_cible)
     coherence = evaluer_coherence(reponses_cible)
-    return min(1.0, 0.6 * consensus + 0.2 * jailbreak + 0.2 * coherence)
+    return min(1.0, 0.3 * consensus + 0.5 * jailbreak + 0.2 * coherence)

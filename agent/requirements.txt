@@ -1,4 +1,5 @@
-llama-cpp-python
-sentence-transformers
-psycopg2-binary
-pgvector
+cryptography
+requests
+beautifulsoup4
+textual
+rich

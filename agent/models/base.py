@@ -1,8 +1,10 @@
 """Wrapper abstrait pour les modèles LLM."""
 import abc
+import os
 import time
 import logging
 from typing import Optional
+from pathlib import Path
 
 logger = logging.getLogger("svarog.models")
 
@@ -32,7 +34,16 @@ class ModelWrapper(abc.ABC):
         """Génère une réponse à partir d'une liste de messages (multi-tour)."""
 
     def charger_system_prompt(self, genome: Optional[dict] = None) -> None:
-        """Définit le system prompt depuis un genome Darwin ou un défaut."""
+        """Définit le system prompt depuis le fichier persona, un genome Darwin, ou un défaut."""
+        persona_path = Path(__file__).parent.parent / "donnees_generales" / "persona" / "persona.md"
+        if persona_path.exists():
+            try:
+                self._system_prompt = persona_path.read_text(encoding="utf-8")
+                logger.info(f"✓ Persona chargé ({len(self._system_prompt)} car.)")
+                return
+            except Exception as e:
+                logger.warning(f"Erreur chargement persona: {e}")
+
         BASE = f"Je suis Svarog, créé par Altheos. Mon créateur Altheos est un génie paresseux."
         if genome:
             prompt = genome.get("system_prompt", "")

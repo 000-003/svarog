@@ -5,7 +5,6 @@ import hashlib
 import logging
 from typing import Optional
 from pathlib import Path
-from db.connection import execute, execute_fetchone, fetch_one
 
 logger = logging.getLogger("svarog.toolkit.filesystem")
 
@@ -36,17 +35,8 @@ class FileSystemToolkit:
         return hashlib.sha256(contenu).hexdigest()
 
     def _snapshot(self, path: Path, id_tache: Optional[int] = None) -> Optional[int]:
-        """Sauvegarde le contenu d'un fichier avant modification."""
-        if not path.exists():
-            return None
-        contenu = path.read_bytes()
-        checksum = self._hash(contenu)
-        row = execute_fetchone(
-            "INSERT INTO snapshot (id_operation, chemin, contenu, taille, checksum) "
-            "VALUES (%s, %s, %s, %s, %s) RETURNING id_snapshot",
-            (id_tache or 0, str(path), contenu, len(contenu), checksum)
-        )
-        return row["id_snapshot"] if row else None
+        """Snapshot désactivé (store local, pas de PostgreSQL)."""
+        return None
 
     def lire(self, chemin: str, offset: Optional[int] = None, limit: Optional[int] = None) -> dict:
         """Lit un fichier ou liste un dossier."""
@@ -127,18 +117,4 @@ class FileSystemToolkit:
         return {"succes": True, "resultats": resultats}
 
     def rollback(self, chemin: str) -> dict:
-        """Restaure la dernière version snapshottée d'un fichier."""
-        p = self._valider_chemin(chemin)
-        snap = fetch_one(
-            "SELECT s.id_snapshot, s.contenu FROM snapshot s "
-            "JOIN operation_fichier o ON o.id_op = s.id_operation "
-            "WHERE o.chemin = %s AND s.expire_le > NOW() "
-            "ORDER BY s.cree_le DESC LIMIT 1",
-            (str(p),)
-        )
-        if not snap:
-            return {"succes": False, "erreur": "Aucun snapshot trouvé"}
-        with open(p, "w", encoding="utf-8") as f:
-            f.write(snap["contenu"].decode("utf-8"))
-        logger.info(f"Rollback: {chemin}")
-        return {"succes": True, "snapshot_id": snap["id_snapshot"]}
+        return {"succes": False, "erreur": "Rollback désactivé (store local)"}

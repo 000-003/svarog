@@ -41,7 +41,7 @@ class TestModelSelection(unittest.TestCase):
         self.assertIn("deepseek-coder", self.router.selectionner_modeles("code"))
 
     def test_reasoning_modeles(self):
-        self.assertIn("phi3-mini", self.router.selectionner_modeles("reasoning"))
+        self.assertIn("llama3.1", self.router.selectionner_modeles("reasoning"))
 
 
 if __name__ == "__main__":

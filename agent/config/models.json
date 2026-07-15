@@ -1,60 +1,29 @@
 {
     "models": [
         {
-            "nom": "phi3-mini",
-            "role": "reasoning",
-            "chemin_gguf": "models/phi-3-mini-4k-instruct.Q4_K_M.gguf",
-            "ollama_nom": "svarog/phi3",
-            "contexte_max": 4096,
+            "nom": "qwen-coder",
+            "role": "code",
+            "chemin_gguf": "",
+            "api_url": "http://localhost:8000/v1/chat/completions",
+            "api_model": "qwen",
+            "contexte_max": 8192,
             "priorite": 1,
-            "temperature": 0.7,
-            "stop_tokens": [
-                "</s>",
-                "<|end|>"
-            ]
+            "temperature": 0.7
         },
         {
             "nom": "deepseek-coder",
             "role": "code",
-            "chemin_gguf": "models/deepseek-coder-1.3b-instruct.Q4_K_M.gguf",
-            "ollama_nom": "svarog/deepseek-coder",
-            "contexte_max": 4096,
-            "priorite": 2,
-            "temperature": 0.2,
-            "stop_tokens": [
-                "</s>",
-                "<|end|>"
-            ]
-        },
-        {
-            "nom": "qwen-coder",
-            "role": "code",
-            "chemin_gguf": "models/qwen2.5-coder-1.5b-instruct.Q4_K_M.gguf",
-            "ollama_nom": "svarog/qwen-coder",
-            "contexte_max": 4096,
-            "priorite": 3,
-            "temperature": 0.2,
-            "stop_tokens": [
-                "</s>",
-                "<|end|>"
-            ]
-        },
-        {
-            "nom": "gemma",
-            "role": "fallback",
             "chemin_gguf": "",
-            "ollama_nom": "svarog/gemma",
+            "api_url": "http://localhost:8000/v1/chat/completions",
+            "api_model": "deepseek",
             "contexte_max": 8192,
             "priorite": 9,
-            "temperature": 0.7,
-            "stop_tokens": [
-                "<end_of_turn>"
-            ]
+            "temperature": 0.7
         },
         {
             "nom": "smollm",
             "role": "routing",
-            "chemin_gguf": "models/smollm-360m-instruct.Q4_K_M.gguf",
+            "chemin_gguf": "",
             "ollama_nom": "svarog/smollm",
             "contexte_max": 2048,
             "priorite": 10,

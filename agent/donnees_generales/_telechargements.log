@@ -1,0 +1,625 @@
+OK      11004 Ko  reseau-et-telecommunications/Bonaventure-Computer-Networking-Principles-Protocols-Practice.pdf
+OK       7363 Ko  reseau-et-telecommunications/Dordal-An-Introduction-to-Computer-Networks.pdf
+OK        944 Ko  architecture-reseau/NIST-SP800-207-Zero-Trust-Architecture.pdf
+OK       2041 Ko  data-analysis/Downey-Think-Stats-2e.pdf
+FAIL (pas un PDF)   data-analysis/Downey-Think-Bayes-2e.pdf  <- https://greenteapress.com/thinkbayes2/thinkbayes2.pdf
+FAIL (pas un PDF)   data-analysis/Hastie-Tibshirani-Elements-of-Statistical-Learning-2e.pdf  <- https://hastie.su.domains/ElemStatLearn/printings/ESLII_print12_toc.pdf
+FAIL (pas un PDF)   data-analysis/James-et-al-Introduction-to-Statistical-Learning-2e.pdf  <- https://hastie.su.domains/ISLR2/ISLRv2_website.pdf
+OK       2435 Ko  data-analysis/Blum-Hopcroft-Kannan-Foundations-of-Data-Science.pdf
+OK      43638 Ko  ia/Zhang-et-al-Dive-into-Deep-Learning.pdf
+OK      17154 Ko  ia/Deisenroth-Mathematics-for-Machine-Learning.pdf
+OK      71415 Ko  ia/Sutton-Barto-Reinforcement-Learning-2e.pdf
+OK       2540 Ko  ia/Shalev-Shwartz-Ben-David-Understanding-Machine-Learning.pdf
+OK       3829 Ko  ia/Daume-A-Course-in-Machine-Learning.pdf
+OK      25740 Ko  ia/Jurafsky-Martin-Speech-and-Language-Processing-3e-draft.pdf
+OK       1900 Ko  securite-de-l-ia/NIST-AI-100-1-AI-Risk-Management-Framework.pdf
+OK        972 Ko  securite-de-l-ia/NIST-AI-100-2e2023-Adversarial-Machine-Learning.pdf
+OK        531 Ko  securite-offensive/NIST-SP800-115-Technical-Guide-to-Security-Testing.pdf
+OK       1703 Ko  securite-defensive/NIST-SP800-61r2-Computer-Security-Incident-Handling-Guide.pdf
+OK       1037 Ko  securite-defensive/NIST-CSWP-Cybersecurity-Framework-1.1.pdf
+OK       5931 Ko  audit-et-conformite/NIST-SP800-53r5-Security-and-Privacy-Controls.pdf
+OK       1503 Ko  audit-et-conformite/NIST-SP800-171r2-Protecting-Controlled-Unclassified-Information.pdf
+OK        807 Ko  audit-et-conformite/NIST-SP800-30r1-Guide-for-Conducting-Risk-Assessments.pdf
+OK       2217 Ko  audit-et-conformite/NIST-SP800-37r2-Risk-Management-Framework.pdf
+OK       1938 Ko  programmation-frontend/Haverbeke-Eloquent-JavaScript-3e.pdf
+OK        899 Ko  programmation-backend/Downey-Think-Python-2e.pdf
+----- terminé -----
+===== BATCH 2 =====
+FAIL (pas un PDF)   data-analysis/Hastie-Tibshirani-Friedman-Elements-of-Statistical-Learning-2e.pdf  <- https://hastie.su.domains/Papers/ESLII.pdf
+OK      20822 Ko  data-analysis/James-et-al-Introduction-to-Statistical-Learning-2e.pdf
+OK       2486 Ko  data-analysis/Downey-Think-Bayes-Bayesian-Statistics.pdf
+FAIL (pas un PDF)   data-analysis/OpenIntro-Statistics-4e.pdf  <- https://www.openintro.org/book/os/os4.pdf
+OK       7243 Ko  genie-logiciel/Abelson-Sussman-Structure-Interpretation-Computer-Programs-SICP.pdf
+OK      15974 Ko  genie-logiciel/Milewski-Category-Theory-for-Programmers.pdf
+OK       6923 Ko  programmation-backend/Eck-Introduction-to-Programming-Using-Java.pdf
+2026-07-15 02:47:56 
+============================================================
+2026-07-15 02:47:56 Début du téléchargement — 15 catégories
+2026-07-15 02:47:56 
+--- architecture-logicielle (9 livres) ---
+2026-07-15 02:47:56   ↓ architecture-logicielle/Architectures-Logicielles-et-Materielles.pdf
+2026-07-15 02:47:56   ↓ architecture-logicielle/Analyse-Conception-LLM-Charoy.pdf
+2026-07-15 02:47:56   ↓ architecture-logicielle/Analyse-et-conception-de-logiciels-ETS.pdf
+2026-07-15 02:47:56   ↓ architecture-logicielle/Architectural-Metapatterns-Poltorak.pdf
+2026-07-15 02:47:56   ↓ architecture-logicielle/Software-Engineering-Giants-Hastings.pdf
+OK      18405 Ko  programmation-full-stack/Chacon-Straub-Pro-Git-2e.pdf
+2026-07-15 02:48:00   ✓ architecture-logicielle/Software-Engineering-Giants-Hastings.pdf (12224 Ko)
+2026-07-15 02:48:00   ↓ architecture-logicielle/Architecture-Open-Source-Apps-v1.pdf
+2026-07-15 02:48:00   ✓ architecture-logicielle/Architectures-Logicielles-et-Materielles.pdf (3109 Ko)
+2026-07-15 02:48:00   ↓ architecture-logicielle/Architecture-Open-Source-Apps-v2.pdf
+2026-07-15 02:48:00   ✓ architecture-logicielle/Analyse-Conception-LLM-Charoy.pdf (3101 Ko)
+2026-07-15 02:48:00   ↓ architecture-logicielle/Cours-Architecture-Logicielle-Jebli.pdf
+2026-07-15 02:48:01   ⚠ HTML reçu (pas un PDF direct) pour https://www.bestcours.com/cours-architecture-logicielle
+2026-07-15 02:48:01   ↓ architecture-logicielle/Safe-by-Design-Haliullin.pdf
+OK       9936 Ko  securite-offensive/OWASP-Web-Security-Testing-Guide.pdf
+2026-07-15 02:48:03   ✓ architecture-logicielle/Safe-by-Design-Haliullin.pdf (1837 Ko)
+2026-07-15 02:48:04   ✓ architecture-logicielle/Architecture-Open-Source-Apps-v2.pdf (5318 Ko)
+OK        500 Ko  securite-defensive/OWASP-Application-Security-Verification-Standard-ASVS.pdf
+2026-07-15 02:48:04   ✓ architecture-logicielle/Architecture-Open-Source-Apps-v1.pdf (5975 Ko)
+OK       1035 Ko  securite-defensive/NIST-SP800-94-Guide-to-Intrusion-Detection-and-Prevention.pdf
+OK        331 Ko  architecture-reseau/NIST-SP800-41r1-Guidelines-on-Firewalls-and-Firewall-Policy.pdf
+OK        569 Ko  reseau-et-telecommunications/NIST-SP800-46r2-Guide-to-Enterprise-Telework-Remote-Access-VPN.pdf
+FAIL (pas un PDF)   reseau-et-telecommunications/NIST-SP800-153-Guidelines-for-Securing-Wireless-LANs.pdf  <- https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-153.pdf
+2026-07-15 02:48:10   ✓ architecture-logicielle/Analyse-et-conception-de-logiciels-ETS.pdf (7541 Ko)
+OK        963 Ko  audit-et-conformite/NIST-SP800-137-Information-Security-Continuous-Monitoring.pdf
+FAIL (pas un PDF)   securite-de-l-ia/CISA-NCSC-Guidelines-for-Secure-AI-System-Development.pdf  <- https://www.cisa.gov/sites/default/files/2023-11/2023-12069-1_Guidelines-for-secure-AI-system-development_508c.pdf
+OK       1147 Ko  securite-de-l-ia/NIST-AI-600-1-Generative-AI-Profile.pdf
+FAIL (pas un PDF)   securite-avec-l-ia/ENISA-Artificial-Intelligence-Cybersecurity-Challenges.pdf  <- https://www.enisa.europa.eu/publications/artificial-intelligence-cybersecurity-challenges/@@download/fullReport
+----- batch2 terminé -----
+2026-07-15 02:48:21   ✓ architecture-logicielle/Architectural-Metapatterns-Poltorak.pdf (76455 Ko)
+2026-07-15 02:48:21 
+--- architecture-reseau (10 livres) ---
+2026-07-15 02:48:21   ↓ architecture-reseau/Principes-Architecture-_reseaux-Andre.pdf
+2026-07-15 02:48:21   ↓ architecture-reseau/Cours-Reseaux-Mammeri.pdf
+2026-07-15 02:48:21   ↓ architecture-reseau/Initiation-reseaux-informatiques-Prieur.pdf
+2026-07-15 02:48:21   ↓ architecture-reseau/Cours-Reseaux-Sehaba.pdf
+2026-07-15 02:48:21   ↓ architecture-reseau/Interconnexion-conception-reseaux-Archimbaud.pdf
+2026-07-15 02:48:21   ✓ architecture-reseau/Initiation-reseaux-informatiques-Prieur.pdf (12 Ko)
+2026-07-15 02:48:21   ↓ architecture-reseau/Cours-Reseaux-Partie1-Urien.pdf
+2026-07-15 02:48:21   ⚠ HTML reçu (pas un PDF direct) pour https://www.bestcours.com/index.php/principes-et-architecture-des-reseaux
+2026-07-15 02:48:21   ↓ architecture-reseau/Polycopie-reseaux-Abdelmalek.pdf
+2026-07-15 02:48:21   ✗ HTTP 404 pour https://www.irit.fr/~Zoubir.Mammeri/Cour s/L3_Cours_Exercices_Reseaux_1998-2007.pdf
+2026-07-15 02:48:21   ↓ architecture-reseau/Support-reseaux-Khatir.pdf
+2026-07-15 02:48:22   ✓ architecture-reseau/Cours-Reseaux-Sehaba.pdf (1089 Ko)
+2026-07-15 02:48:22   ↓ architecture-reseau/Introduction-reseaux-Gluck.pdf
+2026-07-15 02:48:22   ✓ architecture-reseau/Interconnexion-conception-reseaux-Archimbaud.pdf (3886 Ko)
+2026-07-15 02:48:22   ⏭ architecture-reseau/NIST-SP800-207-Zero-Trust-Architecture.pdf existe déjà (944 Ko)
+2026-07-15 02:48:23   ✗ HTTP 404 pour https://perso.univ-lyon1.fr/olivier.gluck/Courses/Supports/L3IF_RE/RE-P1-Intro.pdf
+2026-07-15 02:48:23   ✗ HTTP 404 pour https://elearn.univ-tlemcen.dz/pluginfile.php/257961/mod_resource/content/1/Polycopie%CC%81_AbdelmalekA_SlimaneZ_2020.pdf
+2026-07-15 02:48:23   ✓ architecture-reseau/Cours-Reseaux-Partie1-Urien.pdf (3583 Ko)
+2026-07-15 02:48:24   ✓ architecture-reseau/Support-reseaux-Khatir.pdf (4432 Ko)
+2026-07-15 02:48:24 
+--- reseau-et-telecommunications (5 livres) ---
+2026-07-15 02:48:24   ↓ reseau-et-telecommunications/Bonaventure-Computer-Networking-Principles.pdf
+2026-07-15 02:48:24   ↓ reseau-et-telecommunications/Dordal-Introduction-Computer-Networks.pdf
+2026-07-15 02:48:24   ↓ reseau-et-telecommunications/Kurose-Ross-Computer-Networking.pdf
+2026-07-15 02:48:24   ↓ reseau-et-telecommunications/Cours-Réseaux-Télécoms.pdf
+2026-07-15 02:48:24   ↓ reseau-et-telecommunications/Tanenbaum-Computer-Networks.pdf
+2026-07-15 02:48:24   ⚠ HTML reçu (pas un PDF direct) pour https://www.cours-gratuit.com/cours-reseau/cours-gratuit-de-reseaux-informatiques-pdf
+2026-07-15 02:48:25   ✗ HTTP 404 pour https://www.slideshare.net/taibifarhan/computer-networks-tanenbaum-5th-edition
+2026-07-15 02:48:25   ✗ HTTP 404 pour https://www-net.cs.umass.edu/kurose-ross-lecture-slides/
+2026-07-15 02:48:25   ✗ HTTP 404 pour https://eng.libretexts.org/bookshelves/computer_science/networks/introduction_to_computer_networks
+2026-07-15 02:48:25   ✗ HTTP 404 pour https://www.computer-networking.info/ebook/CNP3-2024.pdf
+2026-07-15 02:48:25 
+--- genie-logiciel (10 livres) ---
+2026-07-15 02:48:25   ↓ genie-logiciel/Cours-Genie-Logiciel-Diallo.pdf
+2026-07-15 02:48:25   ↓ genie-logiciel/Essence-Software-Engineering-Gruhn.pdf
+2026-07-15 02:48:25   ↓ genie-logiciel/Software-Engineering-Sommerville-10e.pdf
+2026-07-15 02:48:25   ↓ genie-logiciel/Handbook-SE-Methods-Letaw.pdf
+2026-07-15 02:48:25   ↓ genie-logiciel/Evidence-based-SE-Jones.pdf
+2026-07-15 02:48:25   ✗ HTTP 403 pour https://www.researchgate.net/profile/Volker-Gruhn/publication/325752377_The_Essence_of_Software_Engineering/links/63de57e964fc8606381a270c/The-Essence-of-Software-Engineering.pdf
+2026-07-15 02:48:25   ↓ genie-logiciel/Software-Architecture-Patterns-Richards.pdf
+2026-07-15 02:48:25   ⚠ HTML reçu (pas un PDF direct) pour https://pdfbib.com/genie-logiciel-b
+2026-07-15 02:48:25   ↓ genie-logiciel/Software-Engineering-Backbone.pdf
+2026-07-15 02:48:26   ✗ HTTP 403 pour https://www.researchgate.net/profile/Rafael-Capilla/publication/366384174_Software_Engineering_The_backbone_of_quality/links
+2026-07-15 02:48:26   ↓ genie-logiciel/Genie-Logiciel-Sommerville-Francais.pdf
+2026-07-15 02:48:26   ✓ genie-logiciel/Software-Architecture-Patterns-Richards.pdf (0 Ko)
+2026-07-15 02:48:26   ↓ genie-logiciel/Genie-Logiciel-Principes-Strohmeier.pdf
+2026-07-15 02:48:28   ✓ genie-logiciel/Evidence-based-SE-Jones.pdf (22247 Ko)
+2026-07-15 02:48:28   ↓ genie-logiciel/Cours-Genie-Logiciel-Yende.pdf
+2026-07-15 02:48:28   ✗ HTTP 401 pour https://archive.org/download/legenielogiciele0000somm/legenielogiciele0000somm.pdf
+2026-07-15 02:48:29   ✓ genie-logiciel/Cours-Genie-Logiciel-Yende.pdf (12 Ko)
+2026-07-15 02:48:29   ✓ genie-logiciel/Handbook-SE-Methods-Letaw.pdf (13201 Ko)
+2026-07-15 02:48:30   ✓ genie-logiciel/Software-Engineering-Sommerville-10e.pdf (4024 Ko)
+2026-07-15 02:48:32   ✗ HTTP 401 pour https://archive.org/download/genielogicielpri0000unse/genielogicielpri0000unse.pdf
+2026-07-15 02:48:32 
+--- securite-offensive (5 livres) ---
+2026-07-15 02:48:32   ↓ securite-offensive/Kali-Linux-Revealed.pdf
+2026-07-15 02:48:32   ↓ securite-offensive/OWASP-Testing-Guide-v5.pdf
+2026-07-15 02:48:32   ↓ securite-offensive/PTES-Technical-Guidelines.pdf
+2026-07-15 02:48:32   ↓ securite-offensive/Red-Team-Operations-Compilation.pdf
+2026-07-15 02:48:32   ↓ securite-offensive/Metasploit-Project-Guide.pdf
+2026-07-15 02:48:32   ✗ HTTP 404 pour https://www.cours-gratuit.com/cours-securite-informatique/cours-complet-sur-le-pentesting-ethical-hacking
+2026-07-15 02:48:32   ✗ HTTP 404 pour https://github.com/OWASP/wstg/releases/download/v5.0/OWASP_Web_Security_Testing_Guide_v5.0.pdf
+2026-07-15 02:48:33   ✗ HTTP 404 pour https://www.metasploit.com/docs/Metasploit_User_Guide.pdf
+2026-07-15 02:48:33   ✗ Erreur https://kali.training/downloads/Kali-Linux-Revealed-2024.pdf: HTTPSConnectionPool(host='kali.training', port=443): Max retries exceeded with url: /downloads/Kali-Linux-Revealed-2024.pdf (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kali.training'. (_ssl.c:1033)")))
+2026-07-15 02:48:34   ⚠ HTML reçu (pas un PDF direct) pour https://web.archive.org/web/2024/http://www.pentest-standard.org/index.php/PTES_Technical_Guidelines
+2026-07-15 02:48:34 
+--- securite-defensive (5 livres) ---
+2026-07-15 02:48:34   ↓ securite-defensive/NIST-Cybersecurity-Framework-v2.pdf
+2026-07-15 02:48:34   ↓ securite-defensive/CIS-Controls-v8.pdf
+2026-07-15 02:48:34   ↓ securite-defensive/SANS-Security-Essentials.pdf
+2026-07-15 02:48:34   ↓ securite-defensive/Blue-Team-Handbook.pdf
+2026-07-15 02:48:34   ↓ securite-defensive/Guide-ANSSI-cybersecurite.pdf
+2026-07-15 02:48:34   ✗ HTTP 404 pour https://github.com/The-Art-of-Hacking/hacktricks/raw/master/
+2026-07-15 02:48:35   ⚠ HTML reçu (pas un PDF direct) pour https://www.cisecurity.org/controls/v8
+2026-07-15 02:48:35   ✗ HTTP 404 pour https://www.ssi.gouv.fr/uploads/2024/01/anssi-guide-cybersecurite.pdf
+2026-07-15 02:48:35   ⚠ HTML reçu (pas un PDF direct) pour https://www.sans.org/security-resources/posters/
+2026-07-15 02:48:36   ✓ securite-defensive/NIST-Cybersecurity-Framework-v2.pdf (1483 Ko)
+2026-07-15 02:48:36 
+--- audit-et-conformite (5 livres) ---
+2026-07-15 02:48:36   ↓ audit-et-conformite/NIST-Risk-Management-Framework.pdf
+2026-07-15 02:48:36   ↓ audit-et-conformite/PCI-DSS-v4.pdf
+2026-07-15 02:48:36   ↓ audit-et-conformite/Soc2-Trust-Services-Criteria.pdf
+2026-07-15 02:48:36   ↓ audit-et-conformite/ISO-27001-Guide-Transition-2022.pdf
+2026-07-15 02:48:36   ↓ audit-et-conformite/Guide-ISO-27005-Gestion-Risques.pdf
+2026-07-15 02:48:37   ✗ HTTP 403 pour https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Standard/PCI-DSS-v4_0.pdf
+2026-07-15 02:48:37   ⚠ HTML reçu (pas un PDF direct) pour https://www.iso.org/standard/75281.html
+2026-07-15 02:48:38   ✗ HTTP 404 pour https://www.aicpa-cima.com/resources/download/trust-services-criteria
+2026-07-15 02:48:38   ✓ audit-et-conformite/ISO-27001-Guide-Transition-2022.pdf (796 Ko)
+2026-07-15 02:48:40   ✓ audit-et-conformite/NIST-Risk-Management-Framework.pdf (2217 Ko)
+2026-07-15 02:48:40 
+--- architecture-et-systemes-information (10 livres) ---
+2026-07-15 02:48:40   ↓ architecture-et-systemes-information/TOGAF-9.2-Standard.pdf
+2026-07-15 02:48:40   ↓ architecture-et-systemes-information/EA-Fundamentals-Fannader.pdf
+2026-07-15 02:48:40   ↓ architecture-et-systemes-information/Dragon1-Fundamentals.pdf
+2026-07-15 02:48:40   ↓ architecture-et-systemes-information/ITIL-Foundation-4.pdf
+2026-07-15 02:48:40   ↓ architecture-et-systemes-information/ITIL4-Foundation-Guide.pdf
+2026-07-15 02:48:40   ✗ HTTP 403 pour https://www.researchgate.net/profile/Remy-Fannader/publication/352706213_Enterprise_Architecture_Fundamentals/links/60d4490ea6fdcc75a24f4e3d/Enterprise-Architecture-Fundamentals.pdf
+2026-07-15 02:48:40   ↓ architecture-et-systemes-information/Guide-Architecture-Entreprise-Sparx.pdf
+2026-07-15 02:48:42   ✓ architecture-et-systemes-information/Dragon1-Fundamentals.pdf (10210 Ko)
+2026-07-15 02:48:42   ↓ architecture-et-systemes-information/Trame-Activites-AE-UrbaEA.pdf
+2026-07-15 02:48:42   ✓ architecture-et-systemes-information/Guide-Architecture-Entreprise-Sparx.pdf (6069 Ko)
+2026-07-15 02:48:42   ↓ architecture-et-systemes-information/Cours-ITIL4-Foundation.pdf
+2026-07-15 02:48:42   ✓ architecture-et-systemes-information/ITIL4-Foundation-Guide.pdf (876 Ko)
+2026-07-15 02:48:42   ↓ architecture-et-systemes-information/Intro-Systemes-Information-Zitouni.pdf
+2026-07-15 02:48:43   ✗ HTTP 403 pour https://univ.ency-education.com/uploads/1/3/1/0/13102001/mi2an_lessons-introduction_systemes_information-zitouni.pdf
+2026-07-15 02:48:43   ↓ architecture-et-systemes-information/EA-Management-Ziemann.pdf
+2026-07-15 02:48:43   ✓ architecture-et-systemes-information/TOGAF-9.2-Standard.pdf (3901 Ko)
+2026-07-15 02:48:43   ✓ architecture-et-systemes-information/Trame-Activites-AE-UrbaEA.pdf (3708 Ko)
+2026-07-15 02:48:43   ⚠ HTML reçu (pas un PDF direct) pour https://pdfcoffee.com/cours-itil-4-pdf-free.html
+2026-07-15 02:48:43   ✗ HTTP 403 pour https://www.researchgate.net/profile/Joerg-Ziemann/publication/361923959_Fundamentals_of_Enterprise_Architecture_Management/links/62e8754b3c0ea8788775ab76/Fundamentals-of-Enterprise-Architecture-Management.pdf
+2026-07-15 02:48:45   ✓ architecture-et-systemes-information/ITIL-Foundation-4.pdf (13629 Ko)
+2026-07-15 02:48:45 
+--- data-analysis (10 livres) ---
+2026-07-15 02:48:45   ⏭ data-analysis/Downey-Think-Stats-2e.pdf existe déjà (2041 Ko)
+2026-07-15 02:48:45   ↓ data-analysis/Blum-Hopcroft-Kannan-Foundations-Data-Science.pdf
+2026-07-15 02:48:45   ↓ data-analysis/Python-Data-Science-Handbook-VanderPlas.pdf
+2026-07-15 02:48:45   ↓ data-analysis/ISLR-2e-James-Witten-Hastie.pdf
+2026-07-15 02:48:45   ↓ data-analysis/Python-for-Everybody-Severance.pdf
+2026-07-15 02:48:45   ↓ data-analysis/Data-Analysis-Python-Klein.pdf
+2026-07-15 02:48:45   ✗ HTTP 404 pour https://jakevdp.github.io/PythonDataScienceHandbook/PythonDataScienceHandbook.pdf
+2026-07-15 02:48:45   ↓ data-analysis/Python-Econometrics-Sheppard.pdf
+2026-07-15 02:48:46   ✗ HTTP 404 pour https://hastie.su.domains/ISLR2/ISLRv2_corrected_June_2023.pdf
+2026-07-15 02:48:46   ↓ data-analysis/R-for-Data-Science-Wickham.pdf
+2026-07-15 02:48:47   ✗ HTTP 404 pour https://r4ds.had.co.nz/R-for-Data-Science.pdf
+2026-07-15 02:48:47   ↓ data-analysis/NIST-SEMATECH-Engineering-Statistics.pdf
+2026-07-15 02:48:48   ✓ data-analysis/Data-Analysis-Python-Klein.pdf (19683 Ko)
+2026-07-15 02:48:48   ↓ data-analysis/Elements-of-Statistical-Learning.pdf
+2026-07-15 02:48:49   ⚠ HTML reçu (pas un PDF direct) pour https://www.itl.nist.gov/div898/handbook/eda/section1/eda11.htm
+2026-07-15 02:48:49   ✗ HTTP 404 pour https://hastie.su.domains/ElemStatLearn/datasets/ESLII_print4.pdf
+2026-07-15 02:48:49   ✓ data-analysis/Python-for-Everybody-Severance.pdf (2313 Ko)
+2026-07-15 02:48:50   ✓ data-analysis/Blum-Hopcroft-Kannan-Foundations-Data-Science.pdf (2435 Ko)
+2026-07-15 02:48:51   ✓ data-analysis/Python-Econometrics-Sheppard.pdf (4446 Ko)
+2026-07-15 02:48:51 
+--- ia (10 livres) ---
+2026-07-15 02:48:51   ↓ ia/Prince-Understanding-Deep-Learning.pdf
+2026-07-15 02:48:51   ↓ ia/Deisenroth-Mathematics-Machine-Learning.pdf
+2026-07-15 02:48:51   ↓ ia/Fleuret-Little-Book-Deep-Learning.pdf
+2026-07-15 02:48:51   ↓ ia/Nielsen-Neural-Networks-Deep-Learning.pdf
+2026-07-15 02:48:51   ↓ ia/Zhang-Dive-into-Deep-Learning.pdf
+2026-07-15 02:48:51   ✗ HTTP 404 pour https://udlbook.github.io/udlbook/UDL.pdf
+2026-07-15 02:48:51   ↓ ia/Shalev-Shwartz-Understanding-Machine-Learning.pdf
+2026-07-15 02:48:53   ✓ ia/Deisenroth-Mathematics-Machine-Learning.pdf (17154 Ko)
+2026-07-15 02:48:53   ⏭ ia/Sutton-Barto-Reinforcement-Learning-2e.pdf existe déjà (71415 Ko)
+2026-07-15 02:48:53   ↓ ia/Daume-Course-Machine-Learning.pdf
+2026-07-15 02:48:55   ✗ HTTP 404 pour https://static.latexstudio.net/article/2020/01/Neural%20Networks%20and%20Deep%20Learning.pdf
+2026-07-15 02:48:55   ↓ ia/Russel-Norvig-AI-Modern-Approach.pdf
+2026-07-15 02:48:57   ✓ ia/Zhang-Dive-into-Deep-Learning.pdf (43638 Ko)
+2026-07-15 02:48:57   ↓ ia/Springer-Unlocking-AI.pdf
+2026-07-15 02:48:57   ✗ HTTP 403 pour https://www.cin.ufpe.br/~tfl2/artificial-intelligence-modern-approach.9780131038059.57768.pdf
+2026-07-15 02:48:58   ✓ ia/Fleuret-Little-Book-Deep-Learning.pdf (4635 Ko)
+2026-07-15 02:49:02   ✓ ia/Daume-Course-Machine-Learning.pdf (3829 Ko)
+2026-07-15 02:49:02   ✓ ia/Springer-Unlocking-AI.pdf (40006 Ko)
+2026-07-15 02:49:02   ✓ ia/Shalev-Shwartz-Understanding-Machine-Learning.pdf (2540 Ko)
+2026-07-15 02:49:02 
+--- securite-de-l-ia (5 livres) ---
+2026-07-15 02:49:02   ↓ securite-de-l-ia/Winning-Battle-Secure-ML-Maaroof.pdf
+2026-07-15 02:49:02   ↓ securite-de-l-ia/NIST-AI-100-2e2025-Adversarial-ML.pdf
+2026-07-15 02:49:02   ↓ securite-de-l-ia/OWASP-AI-Exchange.pdf
+2026-07-15 02:49:02   ↓ securite-de-l-ia/MITRE-ATLAS-AI-Security.pdf
+2026-07-15 02:49:02   ↓ securite-de-l-ia/Springer-LLMs-Cybersecurity.pdf
+2026-07-15 02:49:03   ✗ HTTP 404 pour https://atlas.mitre.org/resources/ATLAS_Matrix.pdf
+2026-07-15 02:49:04   ✓ securite-de-l-ia/NIST-AI-100-2e2025-Adversarial-ML.pdf (1918 Ko)
+2026-07-15 02:49:05   ✓ securite-de-l-ia/OWASP-AI-Exchange.pdf (11574 Ko)
+2026-07-15 02:49:06   ✓ securite-de-l-ia/Springer-LLMs-Cybersecurity.pdf (11610 Ko)
+2026-07-15 02:49:10   ✓ securite-de-l-ia/Winning-Battle-Secure-ML-Maaroof.pdf (5180 Ko)
+2026-07-15 02:49:10 
+--- securite-avec-l-ia (4 livres) ---
+2026-07-15 02:49:10   ↓ securite-avec-l-ia/AI-Cybersecurity-Handbook-Liu.pdf
+2026-07-15 02:49:10   ↓ securite-avec-l-ia/ML-for-Cybersecurity-Springer.pdf
+2026-07-15 02:49:10   ↓ securite-avec-l-ia/Deep-Learning-Cybersecurity-Applications.pdf
+2026-07-15 02:49:10   ↓ securite-avec-l-ia/AI-Powered-Threat-Detection.pdf
+2026-07-15 02:49:11   ⚠ HTML reçu (pas un PDF direct) pour https://link.springer.com/book/10.1007/978-3-031-54827-7
+2026-07-15 02:49:12   ✓ securite-avec-l-ia/Deep-Learning-Cybersecurity-Applications.pdf (2970 Ko)
+2026-07-15 02:49:14   ✓ securite-avec-l-ia/AI-Powered-Threat-Detection.pdf (7569 Ko)
+2026-07-15 02:49:23   ✓ securite-avec-l-ia/AI-Cybersecurity-Handbook-Liu.pdf (14985 Ko)
+2026-07-15 02:49:23 
+--- programmation-full-stack (5 livres) ---
+2026-07-15 02:49:23   ↓ programmation-full-stack/Eloquent-JavaScript-4e.pdf
+2026-07-15 02:49:23   ↓ programmation-full-stack/How-To-Code-NodeJS-DigitalOcean.pdf
+2026-07-15 02:49:23   ↓ programmation-full-stack/How-To-Code-ReactJS-DigitalOcean.pdf
+2026-07-15 02:49:23   ↓ programmation-full-stack/Full-Stack-Open-2024.pdf
+2026-07-15 02:49:23   ↓ programmation-full-stack/Python-for-Everybody.pdf
+2026-07-15 02:49:24   ⚠ HTML reçu (pas un PDF direct) pour https://fullstackopen.com/en/
+2026-07-15 02:49:24   ✓ programmation-full-stack/Eloquent-JavaScript-4e.pdf (1938 Ko)
+2026-07-15 02:49:25   ✓ programmation-full-stack/Python-for-Everybody.pdf (2313 Ko)
+2026-07-15 02:49:26   ✓ programmation-full-stack/How-To-Code-NodeJS-DigitalOcean.pdf (5464 Ko)
+===== BATCH 3 =====
+2026-07-15 02:49:28   ✓ programmation-full-stack/How-To-Code-ReactJS-DigitalOcean.pdf (19542 Ko)
+2026-07-15 02:49:28 
+--- programmation-frontend (5 livres) ---
+2026-07-15 02:49:28   ↓ programmation-frontend/Eloquent-JavaScript-4e.pdf
+2026-07-15 02:49:28   ↓ programmation-frontend/How-To-Code-ReactJS-DigitalOcean.pdf
+2026-07-15 02:49:28   ↓ programmation-frontend/CSS-Notes-Professionals.pdf
+2026-07-15 02:49:28   ↓ programmation-frontend/React-Notes-Professionals.pdf
+2026-07-15 02:49:28   ↓ programmation-frontend/JavaScript-Notes-Professionals.pdf
+OK       8417 Ko  data-analysis/Hastie-Tibshirani-Friedman-Elements-of-Statistical-Learning-2e.pdf
+OK        610 Ko  reseau-et-telecommunications/NIST-SP800-153-Guidelines-for-Securing-Wireless-LANs.pdf
+OK       2279 Ko  securite-de-l-ia/CISA-NCSC-Guidelines-for-Secure-AI-System-Development.pdf
+OK        685 Ko  securite-de-l-ia/ETSI-TR-104-128-Securing-Artificial-Intelligence.pdf
+2026-07-15 02:49:34   ✓ programmation-frontend/Eloquent-JavaScript-4e.pdf (1938 Ko)
+FAIL (pas un PDF)   securite-avec-l-ia/CISA-NSA-Deploying-AI-Systems-Securely.pdf  <- https://media.defense.gov/2024/apr/15/2003439257/-1/-1/0/csi-deploying-ai-systems-securely.pdf
+2026-07-15 02:49:35   ✓ programmation-frontend/How-To-Code-ReactJS-DigitalOcean.pdf (19542 Ko)
+FAIL (pas un PDF)   securite-avec-l-ia/CISA-NSA-AI-Data-Security-Best-Practices.pdf  <- https://media.defense.gov/2025/May/22/2003720601/-1/-1/0/CSI_AI_DATA_SECURITY.PDF
+----- batch3 terminé -----
+2026-07-15 02:49:37   ✓ programmation-frontend/JavaScript-Notes-Professionals.pdf (4193 Ko)
+2026-07-15 02:49:38   ✓ programmation-frontend/React-Notes-Professionals.pdf (1031 Ko)
+2026-07-15 02:49:41   ✓ programmation-frontend/CSS-Notes-Professionals.pdf (3328 Ko)
+2026-07-15 02:49:41 
+--- programmation-backend (5 livres) ---
+2026-07-15 02:49:41   ↓ programmation-backend/SQL-Notes-Professionals.pdf
+2026-07-15 02:49:41   ↓ programmation-backend/Python-Notes-Professionals.pdf
+2026-07-15 02:49:41   ↓ programmation-backend/How-To-Code-NodeJS-DigitalOcean.pdf
+2026-07-15 02:49:41   ↓ programmation-backend/NodeJS-Notes-Professionals.pdf
+2026-07-15 02:49:41   ↓ programmation-backend/Go-Notes-Professionals.pdf
+2026-07-15 02:49:42   ✗ HTTP 404 pour https://goalkicker.com/GoBook/GoNotesForProfessionals.pdf
+2026-07-15 02:49:42   ✗ HTTP 404 pour https://books.goalkicker.com/SQLNotesForProfessionals.pdf
+2026-07-15 02:49:42   ✓ programmation-backend/How-To-Code-NodeJS-DigitalOcean.pdf (5464 Ko)
+2026-07-15 02:49:44   ✓ programmation-backend/NodeJS-Notes-Professionals.pdf (2860 Ko)
+2026-07-15 02:49:44   ✓ programmation-backend/Python-Notes-Professionals.pdf (6212 Ko)
+2026-07-15 02:49:44 
+============================================================
+2026-07-15 02:49:44 Terminé: 59 OK, 0 ignorés, 44 échecs
+OK       2638 Ko  securite-avec-l-ia/ENISA-Multilayer-Framework-for-Good-Cybersecurity-Practices-for-AI.pdf
+OK      11729 Ko  securite-avec-l-ia/ENISA-Artificial-Intelligence-Cybersecurity-Challenges.pdf
+OK        641 Ko  securite-de-l-ia/ENISA-Cybersecurity-of-AI-and-Standardisation.pdf
+2026-07-15 02:52:23 
+============================================================
+2026-07-15 02:52:23 SECOND BATCH — 92 livres
+2026-07-15 02:52:23 
+--- securite-offensive (10) ---
+2026-07-15 02:52:23   ↓ securite-offensive/NIST-SP800-115-Testing-Guide.pdf
+2026-07-15 02:52:23   ↓ securite-offensive/Gray-Hat-Hacking-4th.pdf
+2026-07-15 02:52:23   ↓ securite-offensive/Kali-Linux-Revealed-Official.pdf
+2026-07-15 02:52:23   ↓ securite-offensive/Web-App-Pentesting-Guide.pdf
+2026-07-15 02:52:23   ↓ securite-offensive/Penetration-Testing-Georgia-Weidman.pdf
+2026-07-15 02:52:25   ✓ Penetration-Testing-Georgia-Weidman.pdf (12490 Ko)
+2026-07-15 02:52:25   ↓ securite-offensive/Active-Directory-Pentesting.pdf
+2026-07-15 02:52:26   ✓ NIST-SP800-115-Testing-Guide.pdf (531 Ko)
+2026-07-15 02:52:26   ↓ securite-offensive/Learn-Ethical-Hacking-Scratch.pdf
+2026-07-15 02:52:27   ✓ Web-App-Pentesting-Guide.pdf (16466 Ko)
+2026-07-15 02:52:27   ↓ securite-offensive/Hacker-Playbook-3.pdf
+2026-07-15 02:52:28   ✗ HTTP 404
+2026-07-15 02:52:28   ↓ securite-offensive/Coding-for-Pentesters.pdf
+2026-07-15 02:52:41   ✓ Learn-Ethical-Hacking-Scratch.pdf (60878 Ko)
+2026-07-15 02:52:41   ↓ securite-offensive/Ethical-Hacking-Kamble.pdf
+2026-07-15 02:52:41   ✗ HTTP 403
+2026-07-15 02:52:42   ✓ Active-Directory-Pentesting.pdf (3116 Ko)
+2026-07-15 02:52:42   ✓ Coding-for-Pentesters.pdf (10115 Ko)
+2026-07-15 02:52:44   ✓ Gray-Hat-Hacking-4th.pdf (33103 Ko)
+2026-07-15 02:53:41   ✓ Kali-Linux-Revealed-Official.pdf (27048 Ko)
+2026-07-15 02:53:41 
+--- securite-defensive (9) ---
+2026-07-15 02:53:41   ↓ securite-defensive/NIST-SP800-181-NICE-Framework.pdf
+2026-07-15 02:53:41   ↓ securite-defensive/NIST-SP800-61r2-Incident-Handling.pdf
+2026-07-15 02:53:41   ↓ securite-defensive/NIST-SP800-150-Threat-Info-Sharing.pdf
+2026-07-15 02:53:41   ↓ securite-defensive/NIST-SP800-94-IDPS-Guide.pdf
+2026-07-15 02:53:41   ↓ securite-defensive/NIST-SP800-53Ar5-Assessment.pdf
+2026-07-15 02:53:42   ✓ NIST-SP800-94-IDPS-Guide.pdf (1035 Ko)
+2026-07-15 02:53:42   ↓ securite-defensive/NIST-SP1800-35-Zero-Trust.pdf
+2026-07-15 02:53:43   ✓ NIST-SP800-181-NICE-Framework.pdf (506 Ko)
+2026-07-15 02:53:43   ↓ securite-defensive/Blue-Team-Handbook-SOC.pdf
+2026-07-15 02:53:43   ✓ NIST-SP800-61r2-Incident-Handling.pdf (1703 Ko)
+2026-07-15 02:53:43   ↓ securite-defensive/SANS-2024-SOC-Survey.pdf
+2026-07-15 02:53:43   ✓ NIST-SP800-150-Threat-Info-Sharing.pdf (497 Ko)
+2026-07-15 02:53:43   ↓ securite-defensive/Cloudflare-Zero-Trust-Workforce.pdf
+2026-07-15 02:53:43   ✓ NIST-SP800-53Ar5-Assessment.pdf (7294 Ko)
+2026-07-15 02:53:44   ⚠ HTML reçu (pas un PDF)
+2026-07-15 02:53:44   ✓ Cloudflare-Zero-Trust-Workforce.pdf (3091 Ko)
+2026-07-15 02:53:44   ✓ SANS-2024-SOC-Survey.pdf (1037 Ko)
+2026-07-15 02:53:45   ✓ NIST-SP1800-35-Zero-Trust.pdf (1519 Ko)
+2026-07-15 02:53:45 
+--- reseau-et-telecommunications (6) ---
+2026-07-15 02:53:45   ↓ reseau-et-telecommunications/Tanenbaum-Computer-Networks-5e.pdf
+2026-07-15 02:53:45   ↓ reseau-et-telecommunications/Stevens-TCP-IP-Illustrated-v1.pdf
+2026-07-15 02:53:45   ↓ reseau-et-telecommunications/IBM-TCP-IP-Tutorial.pdf
+2026-07-15 02:53:45   ↓ reseau-et-telecommunications/Bonaventure-Networking-Principles-alt.pdf
+2026-07-15 02:53:45   ↓ reseau-et-telecommunications/Kurose-Ross-Top-Down-Approach-8e.pdf
+2026-07-15 02:53:48   ✓ Bonaventure-Networking-Principles-alt.pdf (8854 Ko)
+2026-07-15 02:53:48   ↓ reseau-et-telecommunications/NIST-SP800-183-IoT-Networks.pdf
+2026-07-15 02:53:50   ✓ NIST-SP800-183-IoT-Networks.pdf (2796 Ko)
+2026-07-15 02:53:50   ✓ Stevens-TCP-IP-Illustrated-v1.pdf (13620 Ko)
+2026-07-15 02:53:51   ✓ Kurose-Ross-Top-Down-Approach-8e.pdf (1483 Ko)
+2026-07-15 02:53:53   ✓ IBM-TCP-IP-Tutorial.pdf (6572 Ko)
+2026-07-15 02:54:00   ✓ Tanenbaum-Computer-Networks-5e.pdf (8256 Ko)
+2026-07-15 02:54:00 
+--- programmation-backend (10) ---
+2026-07-15 02:54:00   ↓ programmation-backend/GreenTea-Think-Java.pdf
+2026-07-15 02:54:00   ↓ programmation-backend/GreenTea-Think-Python-2e.pdf
+2026-07-15 02:54:00   ↓ programmation-backend/GreenTea-Think-OS.pdf
+2026-07-15 02:54:00   ↓ programmation-backend/GreenTea-Think-Bayes.pdf
+2026-07-15 02:54:00   ↓ programmation-backend/DO-How-To-Code-Python3.pdf
+2026-07-15 02:54:01   ✓ GreenTea-Think-OS.pdf (359 Ko)
+2026-07-15 02:54:01   ↓ programmation-backend/DO-How-To-Code-Go.pdf
+2026-07-15 02:54:02   ✓ GreenTea-Think-Python-2e.pdf (899 Ko)
+2026-07-15 02:54:02   ↓ programmation-backend/GK-Java-Notes.pdf
+2026-07-15 02:54:02   ✓ GreenTea-Think-Java.pdf (2078 Ko)
+2026-07-15 02:54:02   ↓ programmation-backend/GK-PostgreSQL-Notes.pdf
+2026-07-15 02:54:02   ✓ GreenTea-Think-Bayes.pdf (2486 Ko)
+2026-07-15 02:54:02   ↓ programmation-backend/GK-Git-Notes.pdf
+2026-07-15 02:54:03   ✓ DO-How-To-Code-Go.pdf (2870 Ko)
+2026-07-15 02:54:03   ↓ programmation-backend/DO-Making-Servers-Work.pdf
+2026-07-15 02:54:05   ✓ GK-PostgreSQL-Notes.pdf (937 Ko)
+2026-07-15 02:54:05   ✓ DO-How-To-Code-Python3.pdf (4904 Ko)
+2026-07-15 02:54:05   ✓ GK-Git-Notes.pdf (2546 Ko)
+2026-07-15 02:54:05   ✓ DO-Making-Servers-Work.pdf (4865 Ko)
+2026-07-15 02:54:12   ✓ GK-Java-Notes.pdf (7213 Ko)
+2026-07-15 02:54:12 
+--- programmation-full-stack (9) ---
+2026-07-15 02:54:12   ↓ programmation-full-stack/DO-Kubernetes-FullStack.pdf
+2026-07-15 02:54:12   ↓ programmation-full-stack/DO-Understanding-DOM.pdf
+2026-07-15 02:54:12   ↓ programmation-full-stack/DO-Build-Website-CSS-HTML.pdf
+2026-07-15 02:54:12   ↓ programmation-full-stack/GK-TypeScript-Notes.pdf
+2026-07-15 02:54:12   ↓ programmation-full-stack/GK-HTML5-Notes.pdf
+2026-07-15 02:54:14   ✓ DO-Understanding-DOM.pdf (3407 Ko)
+2026-07-15 02:54:14   ↓ programmation-full-stack/NoStarch-Complete-Developer.pdf
+2026-07-15 02:54:15   ✓ GK-HTML5-Notes.pdf (1336 Ko)
+2026-07-15 02:54:15   ↓ programmation-full-stack/Pro-MERN-Stack.pdf
+2026-07-15 02:54:15   ✓ DO-Kubernetes-FullStack.pdf (8656 Ko)
+2026-07-15 02:54:15   ↓ programmation-full-stack/NodeJS-Novice-to-Ninja.pdf
+2026-07-15 02:54:15   ✓ GK-TypeScript-Notes.pdf (1171 Ko)
+2026-07-15 02:54:15   ↓ programmation-full-stack/Angular-TypeScript-2e.pdf
+2026-07-15 02:54:17   ✓ Pro-MERN-Stack.pdf (3551 Ko)
+2026-07-15 02:54:17   ✓ NoStarch-Complete-Developer.pdf (7319 Ko)
+2026-07-15 02:54:18   ✓ Angular-TypeScript-2e.pdf (13279 Ko)
+2026-07-15 02:54:25   ✓ DO-Build-Website-CSS-HTML.pdf (13395 Ko)
+2026-07-15 02:54:27   ✓ NodeJS-Novice-to-Ninja.pdf (7667 Ko)
+2026-07-15 02:54:27 
+--- programmation-frontend (7) ---
+2026-07-15 02:54:27   ↓ programmation-frontend/GK-Angular2-Notes.pdf
+2026-07-15 02:54:27   ↓ programmation-frontend/GK-VueJS-Notes.pdf
+2026-07-15 02:54:27   ↓ programmation-frontend/GK-TypeScript-Notes.pdf
+2026-07-15 02:54:27   ↓ programmation-frontend/OReilly-Transforms-CSS.pdf
+2026-07-15 02:54:27   ↓ programmation-frontend/GK-ReactNative-Notes.pdf
+2026-07-15 02:54:28   ✗ HTTP 404
+2026-07-15 02:54:28   ↓ programmation-frontend/OReilly-Modern-JS.pdf
+2026-07-15 02:54:28   ✗ HTTP 404
+2026-07-15 02:54:28   ↓ programmation-frontend/Angular-TypeScript-2e.pdf
+2026-07-15 02:54:29   ✗ HTTP 404
+2026-07-15 02:54:29   ✓ GK-Angular2-Notes.pdf (1759 Ko)
+2026-07-15 02:54:30   ✓ Angular-TypeScript-2e.pdf (13279 Ko)
+2026-07-15 02:54:31   ✓ GK-TypeScript-Notes.pdf (1171 Ko)
+2026-07-15 02:54:32   ✓ GK-ReactNative-Notes.pdf (1354 Ko)
+2026-07-15 02:54:32 
+--- architecture-et-systemes-information (10) ---
+2026-07-15 02:54:32   ⏭ architecture-et-systemes-information/Dragon1-Fundamentals.pdf existe déjà
+2026-07-15 02:54:32   ↓ architecture-et-systemes-information/EA-Fundamentals-Fannader.pdf
+2026-07-15 02:54:32   ⏭ architecture-et-systemes-information/TOGAF-9.2-Standard.pdf existe déjà
+2026-07-15 02:54:32   ⏭ architecture-et-systemes-information/ITIL-Foundation-4.pdf existe déjà
+2026-07-15 02:54:32   ⏭ architecture-et-systemes-information/ITIL4-Foundation-Guide.pdf existe déjà
+2026-07-15 02:54:32   ↓ architecture-et-systemes-information/Intro-SI-Zitouni.pdf
+2026-07-15 02:54:32   ↓ architecture-et-systemes-information/Guide-AE-Sparx.pdf
+2026-07-15 02:54:32   ↓ architecture-et-systemes-information/Trame-AE-UrbaEA.pdf
+2026-07-15 02:54:32   ↓ architecture-et-systemes-information/EA-Management-Ziemann.pdf
+2026-07-15 02:54:32   ✗ HTTP 403
+2026-07-15 02:54:32   ↓ architecture-et-systemes-information/Cours-ITIL4-Foundation.pdf
+2026-07-15 02:54:32   ✗ HTTP 403
+2026-07-15 02:54:32   ✗ HTTP 403
+2026-07-15 02:54:33   ✓ Guide-AE-Sparx.pdf (6069 Ko)
+2026-07-15 02:54:33   ⚠ HTML reçu (pas un PDF)
+2026-07-15 02:54:33   ✓ Trame-AE-UrbaEA.pdf (3708 Ko)
+2026-07-15 02:54:33 
+--- securite-avec-l-ia (8) ---
+2026-07-15 02:54:33   ⏭ securite-avec-l-ia/AI-Cybersecurity-Handbook-Liu.pdf existe déjà
+2026-07-15 02:54:33   ⏭ securite-avec-l-ia/AI-Powered-Threat-Detection.pdf existe déjà
+2026-07-15 02:54:33   ↓ securite-avec-l-ia/Springer-LLMs-Cybersecurity.pdf
+2026-07-15 02:54:33   ↓ securite-avec-l-ia/NIST-AI-100-2e2025.pdf
+2026-07-15 02:54:33   ⏭ securite-avec-l-ia/Deep-Learning-Cybersecurity-Applications.pdf existe déjà
+2026-07-15 02:54:33   ↓ securite-avec-l-ia/ML-for-Cybersecurity-Survey.pdf
+2026-07-15 02:54:33   ↓ securite-avec-l-ia/OWASP-AI-Exchange.pdf
+2026-07-15 02:54:33   ↓ securite-avec-l-ia/Adversarial-ML-Taxonomy.pdf
+2026-07-15 02:54:34   ✓ ML-for-Cybersecurity-Survey.pdf (359 Ko)
+2026-07-15 02:54:35   ✓ NIST-AI-100-2e2025.pdf (1918 Ko)
+2026-07-15 02:54:36   ✓ Springer-LLMs-Cybersecurity.pdf (11610 Ko)
+2026-07-15 02:54:36   ✓ Adversarial-ML-Taxonomy.pdf (1474 Ko)
+2026-07-15 02:54:37   ✓ OWASP-AI-Exchange.pdf (11574 Ko)
+2026-07-15 02:54:37 
+--- genie-logiciel (7) ---
+2026-07-15 02:54:37   ⏭ genie-logiciel/Evidence-based-SE-Jones.pdf existe déjà
+2026-07-15 02:54:37   ⏭ genie-logiciel/Software-Engineering-Sommerville-10e.pdf existe déjà
+2026-07-15 02:54:37   ↓ genie-logiciel/Essence-Software-Engineering.pdf
+2026-07-15 02:54:37   ↓ genie-logiciel/Software-Architecture-Patterns-OReilly.pdf
+2026-07-15 02:54:37   ⏭ genie-logiciel/Handbook-SE-Methods-Letaw.pdf existe déjà
+2026-07-15 02:54:37   ↓ genie-logiciel/Genie-Logiciel-Sommerville-FR.pdf
+2026-07-15 02:54:37   ⏭ genie-logiciel/Cours-Genie-Logiciel-Yende.pdf existe déjà
+2026-07-15 02:54:38   ✗ HTTP 403
+2026-07-15 02:54:38   ✓ Software-Architecture-Patterns-OReilly.pdf (0 Ko)
+2026-07-15 02:54:40   ✗ HTTP 401
+2026-07-15 02:54:40 
+--- audit-et-conformite (7) ---
+2026-07-15 02:54:40   ↓ audit-et-conformite/NIST-RMF-SP800-37r2.pdf
+2026-07-15 02:54:40   ↓ audit-et-conformite/NIST-CSF-v2.pdf
+2026-07-15 02:54:40   ↓ audit-et-conformite/PCI-DSS-v4.pdf
+2026-07-15 02:54:40   ↓ audit-et-conformite/NIST-SP800-53r5-Controls.pdf
+2026-07-15 02:54:40   ⏭ audit-et-conformite/ISO-27001-Guide-Transition-2022.pdf existe déjà
+2026-07-15 02:54:40   ↓ audit-et-conformite/NIST-SP800-53B-Baselines.pdf
+2026-07-15 02:54:41   ✗ HTTP 403
+2026-07-15 02:54:41   ↓ audit-et-conformite/NIST-Cybersecurity-Framework-v2.pdf
+2026-07-15 02:54:42   ✓ NIST-SP800-53r5-Controls.pdf (5931 Ko)
+2026-07-15 02:54:42   ✓ NIST-CSF-v2.pdf (1483 Ko)
+2026-07-15 02:54:43   ✓ NIST-Cybersecurity-Framework-v2.pdf (1483 Ko)
+2026-07-15 02:54:43   ✓ NIST-RMF-SP800-37r2.pdf (2217 Ko)
+2026-07-15 02:54:43   ✓ NIST-SP800-53B-Baselines.pdf (1589 Ko)
+2026-07-15 02:54:43 
+--- data-analysis (4) ---
+2026-07-15 02:54:43   ↓ data-analysis/Elements-of-Statistical-Learning.pdf
+2026-07-15 02:54:43   ↓ data-analysis/NIST-SEMATECH-ESL.pdf
+2026-07-15 02:54:43   ↓ data-analysis/ISLR-2e-James-Witten-Hastie.pdf
+2026-07-15 02:54:43   ↓ data-analysis/Python-Data-Science-Handbook.pdf
+2026-07-15 02:54:44   ✗ HTTP 404
+2026-07-15 02:54:44   ✗ HTTP 404
+2026-07-15 02:54:44   ✗ HTTP 404
+2026-07-15 02:54:44   ⚠ HTML reçu (pas un PDF)
+2026-07-15 02:54:44 
+--- securite-de-l-ia (5) ---
+2026-07-15 02:54:44   ↓ securite-de-l-ia/AI-Cybersecurity-Handbook-Liu.pdf
+2026-07-15 02:54:44   ⏭ securite-de-l-ia/Springer-LLMs-Cybersecurity.pdf existe déjà
+2026-07-15 02:54:44   ⏭ securite-de-l-ia/OWASP-AI-Exchange.pdf existe déjà
+2026-07-15 02:54:44   ↓ securite-de-l-ia/Winning-Battle-Secure-ML.pdf
+2026-07-15 02:54:44   ↓ securite-de-l-ia/NIST-AI-100-2e2025.pdf
+2026-07-15 02:54:46   ✓ AI-Cybersecurity-Handbook-Liu.pdf (14985 Ko)
+2026-07-15 02:54:50   ✓ NIST-AI-100-2e2025.pdf (1918 Ko)
+2026-07-15 02:54:52   ✓ Winning-Battle-Secure-ML.pdf (5180 Ko)
+2026-07-15 02:54:52 
+Terminé: 75 OK, 17 échecs
+2026-07-15 02:55:21 
+TROISIÈME BATCH
+2026-07-15 02:55:21 
+--- ia (3) ---
+2026-07-15 02:55:21   ↓ ia/Bengio-Deep-Learning.pdf
+2026-07-15 02:55:21   ↓ ia/Russell-Norvig-AI-Modern-Approach-4e.pdf
+2026-07-15 02:55:21   ↓ ia/Goodfellow-Deep-Learning-Full.pdf
+2026-07-15 02:55:23   ✓ (977 Ko)
+2026-07-15 02:55:23   ✗ HTTP 403
+2026-07-15 02:55:25   ✓ (15739 Ko)
+2026-07-15 02:55:25 
+--- architecture-logicielle (2) ---
+2026-07-15 02:55:25   ↓ architecture-logicielle/SEI-Software-Architecture-Documentation.pdf
+2026-07-15 02:55:25   ↓ architecture-logicielle/OReilly-Software-Architecture-Patterns.pdf
+2026-07-15 02:55:25   ✓ (0 Ko)
+2026-07-15 02:55:27   ✗ HTTP 404
+2026-07-15 02:55:27 
+--- architecture-reseau (4) ---
+2026-07-15 02:55:27   ↓ architecture-reseau/Kurose-Ross-Top-Down-7e.pdf
+2026-07-15 02:55:27   ↓ architecture-reseau/Dordal-Intronetworks-Current.pdf
+2026-07-15 02:55:27   ↓ architecture-reseau/NIST-SP800-204D-DevSecOps.pdf
+2026-07-15 02:55:28   ✓ (815 Ko)
+2026-07-15 02:55:28   ↓ architecture-reseau/Tanenbaum-Computer-Networks-5e-alt.pdf
+2026-07-15 02:55:29   ✓ (7363 Ko)
+2026-07-15 02:55:30   ✗ HTTP 404
+2026-07-15 02:55:35   ✓ (2630 Ko)
+2026-07-15 02:55:35 
+--- genie-logiciel (5) ---
+2026-07-15 02:55:35   ↓ genie-logiciel/Cours-Genie-Logiciel-Bestcours.pdf
+2026-07-15 02:55:35   ↓ genie-logiciel/UML-Notes-Professionals.pdf
+2026-07-15 02:55:35   ↓ genie-logiciel/Pressman-Software-Engineering-9e.pdf
+2026-07-15 02:55:35   ⚠ HTML
+2026-07-15 02:55:35   ↓ genie-logiciel/Software-Engineering-at-Google.pdf
+2026-07-15 02:55:35   ✗ HTTP 404
+2026-07-15 02:55:35   ↓ genie-logiciel/Design-Patterns-GoF-Notes.pdf
+2026-07-15 02:55:36   ⚠ HTML
+2026-07-15 02:55:36   ✗ HTTP 404
+2026-07-15 02:55:38   ✗ HTTP 503
+2026-07-15 02:55:38 
+--- audit-et-conformite (2) ---
+2026-07-15 02:55:38   ↓ audit-et-conformite/CIS-Controls-v8.pdf
+2026-07-15 02:55:38   ↓ audit-et-conformite/COBIT-2019-Principles.pdf
+2026-07-15 02:55:38   ⚠ HTML
+2026-07-15 02:55:39   ⚠ HTML
+2026-07-15 02:55:39 
+--- data-analysis (2) ---
+2026-07-15 02:55:39   ↓ data-analysis/R-for-Data-Science-Wickham.pdf
+2026-07-15 02:55:39   ↓ data-analysis/NIST-Engineering-Statistics-Handbook.pdf
+2026-07-15 02:55:39   ✗ HTTP 404
+2026-07-15 02:55:40   ⚠ HTML
+2026-07-15 02:55:40 
+--- securite-offensive (2) ---
+2026-07-15 02:55:40   ↓ securite-offensive/Metasploit-5e-Kennedy.pdf
+2026-07-15 02:55:40   ↓ securite-offensive/OWASP-WSTG-v5.pdf
+2026-07-15 02:55:41   ✗ HTTP 404
+2026-07-15 02:55:41   ✗ HTTP 404
+2026-07-15 02:55:41 
+--- programmation-frontend (1) ---
+2026-07-15 02:55:41   ↓ programmation-frontend/OReilly-You-Dont-Know-JS-Up-Going.pdf
+2026-07-15 02:55:41   ✗ HTTP 403
+2026-07-15 02:55:41 
+--- architecture-et-systemes-information (2) ---
+2026-07-15 02:55:41   ↓ architecture-et-systemes-information/TOGAF-10-Intro.pdf
+2026-07-15 02:55:41   ↓ architecture-et-systemes-information/OpenGroup-Architecture-Framework.pdf
+2026-07-15 02:55:43   ⚠ HTML
+2026-07-15 02:55:44   ⚠ HTML
+2026-07-15 02:55:44 
+Batch 3: 6 OK, 17 échecs
+2026-07-15 02:56:05 
+QUATRIÈME BATCH
+2026-07-15 02:56:05 
+--- architecture-et-systemes-information (4) ---
+2026-07-15 02:56:05   ↓ architecture-et-systemes-information/ITIL-4-Create-Deliver-Support.pdf
+2026-07-15 02:56:05   ↓ architecture-et-systemes-information/TOGAF-9.2-Complete.pdf
+2026-07-15 02:56:05   ↓ architecture-et-systemes-information/Zachman-Framework-Intro.pdf
+2026-07-15 02:56:06   ✗ HTTPSConnectionPool(host='www.zachman.com', port=443): Max retries exceeded with url: /resources/zachman-framework (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zachman.com'. (_ssl.c:1033)")))
+2026-07-15 02:56:06   ↓ architecture-et-systemes-information/OpenGroup-Architecture-Standard.pdf
+2026-07-15 02:56:08   ⚠ HTML
+2026-07-15 02:56:12   ✗ HTTP 503
+2026-07-15 02:56:16   ✓ (3901 Ko)
+2026-07-15 02:56:16 
+--- architecture-logicielle (2) ---
+2026-07-15 02:56:16   ↓ architecture-logicielle/OReilly-Reactive-Microservices.pdf
+2026-07-15 02:56:16   ↓ architecture-logicielle/OReilly-Microservices-AntiPatterns.pdf
+2026-07-15 02:56:17   ✗ HTTP 403
+2026-07-15 02:56:17   ✗ HTTP 403
+2026-07-15 02:56:17 
+--- audit-et-conformite (2) ---
+2026-07-15 02:56:17   ↓ audit-et-conformite/NIST-SP800-53r5-Complete.pdf
+2026-07-15 02:56:17   ↓ audit-et-conformite/COBIT-2019-Design-Guide.pdf
+2026-07-15 02:56:18   ✗ HTTP 404
+2026-07-15 02:56:19   ✓ (5931 Ko)
+2026-07-15 02:56:19 
+--- data-analysis (3) ---
+2026-07-15 02:56:19   ↓ data-analysis/Think-Stats-2e-Allen-Downey.pdf
+2026-07-15 02:56:19   ↓ data-analysis/Elements-of-Statistical-Learning-ESLII.pdf
+2026-07-15 02:56:19   ↓ data-analysis/Think-Bayes-2e-Allen-Downey.pdf
+2026-07-15 02:56:20   ✗ HTTP 404
+2026-07-15 02:56:20   ✗ HTTP 404
+2026-07-15 02:56:21   ✓ (2041 Ko)
+2026-07-15 02:56:21 
+--- genie-logiciel (5) ---
+2026-07-15 02:56:21   ↓ genie-logiciel/Object-Oriented-vs-Functional.pdf
+2026-07-15 02:56:21   ↓ genie-logiciel/UML-Notes-Professionals.pdf
+2026-07-15 02:56:21   ↓ genie-logiciel/Design-Patterns-Notes.pdf
+2026-07-15 02:56:21   ✗ HTTP 403
+2026-07-15 02:56:21   ↓ genie-logiciel/Real-World-Maintainable-Software.pdf
+2026-07-15 02:56:22   ✗ HTTP 404
+2026-07-15 02:56:22   ↓ genie-logiciel/Migrating-Cloud-Native-Apps.pdf
+2026-07-15 02:56:22   ✗ HTTP 404
+2026-07-15 02:56:22   ✗ HTTP 403
+2026-07-15 02:56:22   ✗ HTTP 403
+2026-07-15 02:56:22 
+--- securite-offensive (2) ---
+2026-07-15 02:56:22   ↓ securite-offensive/OWASP-Testing-Guide-v5.pdf
+2026-07-15 02:56:22   ↓ securite-offensive/NIST-SP800-115-Testing.pdf
+2026-07-15 02:56:23   ✗ HTTP 404
+2026-07-15 02:56:24   ✓ (531 Ko)
+2026-07-15 02:56:24 
+--- programmation-frontend (1) ---
+2026-07-15 02:56:24   ↓ programmation-frontend/OReilly-JS-Collection.pdf
+2026-07-15 02:56:25   ✗ HTTP 403
+2026-07-15 02:56:25 
+--- architecture-reseau (1) ---
+2026-07-15 02:56:25   ↓ architecture-reseau/NIST-SP800-94-IDPS.pdf
+2026-07-15 02:56:26   ✓ (1035 Ko)
+2026-07-15 02:56:26 
+Batch 4: 5 OK, 15 échecs
+2026-07-15 02:57:03 ✓ audit-et-conformite/NIST-Cybersecurity-Framework.pdf (1483 Ko)
+2026-07-15 02:57:05 ✓ data-analysis/NIST-SEMATECH-Handbook.pdf (1 Ko)

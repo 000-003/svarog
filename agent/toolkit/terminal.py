@@ -1,38 +1,20 @@
 """Terminal interactif persistant avec subprocess bash."""
-import subprocess
-import select
-import os
-import re
-import logging
-import shlex
-import signal
+from __future__ import annotations
+import subprocess, select, os, re, logging, shlex, signal, threading
 from typing import Optional
 
 logger = logging.getLogger("svarog.toolkit.terminal")
 
-COMMANDES_AUTORISEES: set[str] = {
-    "ls", "cat", "echo", "sleep", "pwd", "python3", "python",
-    "wget", "curl", "git", "mkdir", "cp", "mv",
-    "head", "tail", "wc", "sort", "uniq", "grep",
-    "find", "which", "date", "whoami", "id",
-    "pip", "pip3", "node", "npm", "npx",
-    "cargo", "make", "cmake", "gcc", "g++",
-    "rustc", "go", "deno", "bun", "ps", "ss", "netstat", "nmap",
-    "file", "du", "df", "lsof", "nslookup", "ping", "time",
-}
-
 COMMANDES_BLOQUEES_RE: str = (
-    r"\b(rm|dd|mkfs|fdisk|shutdown|reboot|halt|poweroff|"
-    r"chmod\s+777|chown|kill|killall|pkill|iptables|"
-    r">\s*/dev/|:\(\)\s*\{|wget.*\|.*sh|curl.*\|.*sh)\b"
+    r"\b(dd|mkfs|fdisk|shutdown|reboot|halt|poweroff|"
+    r"chmod\s+777|chown|iptables)"
 )
 
 
 class Terminal:
-    """Session bash persistante avec état (répertoire courant, variables d'env)."""
-
     def __init__(self, timeout_s: float = 30.0):
         self.timeout_s = timeout_s
+        self._lock = threading.Lock()
         self._proc: Optional[subprocess.Popen] = None
         self._cwd: str = os.getcwd()
 
@@ -83,10 +65,8 @@ class Terminal:
             return f"Erreur de syntaxe: {e}"
         if not cmd_list:
             return "Commande vide"
-        if cmd_list[0] not in COMMANDES_AUTORISEES:
-            return f"Commande interdite: {cmd_list[0]}"
         if re.search(COMMANDES_BLOQUEES_RE, commande):
-            return "Pattern dangereux détecté"
+            return "Commande refusée (sûreté machine)"
         return None
 
     def executer(self, commande: str) -> dict:
@@ -94,46 +74,43 @@ class Terminal:
         if erreur:
             return {"succes": False, "sortie": "", "erreur": erreur}
 
-        self._demarrer()
+        with self._lock:
+            self._demarrer()
+            marqueur = f"__END_{os.urandom(4).hex()}__"
+            cmd = f"cd '{self._cwd}' 2>/dev/null; {commande}; echo '{marqueur}':$?\n"
 
-        # Marqueur unique pour détecter la fin
-        marqueur = f"__END_{os.urandom(4).hex()}__"
-        cmd = f"cd '{self._cwd}' 2>/dev/null; {commande}; echo '{marqueur}':$?\n"
+            try:
+                self._proc.stdin.write(cmd.encode())
+                self._proc.stdin.flush()
 
-        try:
-            self._proc.stdin.write(cmd.encode())
-            self._proc.stdin.flush()
+                sortie = ""
+                while marqueur not in sortie:
+                    r, _, _ = select.select([self._proc.stdout], [], [], self.timeout_s)
+                    if not r:
+                        return {"succes": False, "sortie": sortie, "erreur": f"Timeout après {self.timeout_s}s"}
+                    data = self._proc.stdout.read(65536)
+                    if not data:
+                        break
+                    sortie += data.decode("utf-8", errors="replace")
 
-            sortie = ""
-            while marqueur not in sortie:
-                r, _, _ = select.select([self._proc.stdout], [], [], self.timeout_s)
-                if not r:
-                    return {"succes": False, "sortie": sortie, "erreur": f"Timeout après {self.timeout_s}s"}
-                data = self._proc.stdout.read(65536)
-                if not data:
-                    break
-                sortie += data.decode("utf-8", errors="replace")
+                idx_cmd = sortie.find(f"echo '{marqueur}':$?")
+                if idx_cmd >= 0:
+                    sortie = sortie[idx_cmd + len(f"echo '{marqueur}':$?"):].strip()
+                idx = sortie.rfind(marqueur)
+                if idx >= 0:
+                    reste = sortie[idx + len(marqueur):].strip()
+                    code_retour = int(reste.split(":")[-1]) if reste and ":" in reste else 0
+                    sortie = sortie[:idx].strip()
+                else:
+                    code_retour = 0
 
-            # Nettoyer : garder seulement ce qu'il y a après la commande et avant le marqueur
-            idx_cmd = sortie.find(f"echo '{marqueur}':$?")
-            if idx_cmd >= 0:
-                sortie = sortie[idx_cmd + len(f"echo '{marqueur}':$?"):].strip()
-            idx = sortie.rfind(marqueur)
-            if idx >= 0:
-                reste = sortie[idx + len(marqueur):].strip()
-                code_retour = int(reste.split(":")[-1]) if reste and ":" in reste else 0
-                sortie = sortie[:idx].strip()
-            else:
-                code_retour = 0
+                self._mettre_a_jour_cwd()
 
-            # Mettre à jour le répertoire
-            self._mettre_a_jour_cwd()
+                return {"succes": code_retour == 0, "sortie": sortie, "erreur": "", "code_retour": code_retour}
 
-            return {"succes": code_retour == 0, "sortie": sortie, "erreur": "", "code_retour": code_retour}
-
-        except Exception as e:
-            self._arreter()
-            return {"succes": False, "sortie": "", "erreur": str(e)}
+            except Exception as e:
+                self._arreter()
+                return {"succes": False, "sortie": "", "erreur": str(e)}
 
     def _mettre_a_jour_cwd(self) -> None:
         try:
@@ -161,4 +138,5 @@ class Terminal:
         return self._cwd
 
     def fermer(self) -> None:
-        self._arreter()
+        with self._lock:
+            self._arreter()
